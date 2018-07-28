@@ -21,12 +21,12 @@ Each language will have its own branch, the contents of each branch are meant to
 
 Branch structure:
 
-/master
-/en
-/es
-/pt 
-/kr
-/cn
-/...
+/master  
+/en  
+/es  
+/pt   
+/kr  
+/cn  
+/...  
 
 
