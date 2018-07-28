@@ -1,6 +1,6 @@
 ## Introduction
 
-This project is an initiative of EOS Argentina Block Producer with the goal to generate a multilenguage content space for the community. 
+This project is an initiative of EOS Argentina Block Producer with the goal to generate a multilenguage content space for the community.
 We hope that the community from all around the world joins this initiative in order to create contents both trusted and updated.
 
 The contents of this repository are under the open source license, they can be used or distributed freely.
